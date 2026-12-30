@@ -70,7 +70,7 @@
     "eslint": "^9.0.0",
     "eslint-config-prettier": "^10.0.0",
     "ethers": "^6.17.0",
-    "glob": "^13.0.0",
+    "glob": "^15.0.5",
     "globals": "^17.0.0",
     "graphlib": "^2.1.8",
     "hardhat": "^2.28.5",
